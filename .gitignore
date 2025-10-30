@@ -1,0 +1,100 @@
+## Build results
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+logs/
+*.log
+*.tlog
+
+# User-specific files
+*.rsuser
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build artifacts
+*.dll
+*.exe
+*.app
+*.appx
+*.apk
+*.dmg
+*.pkg
+*.so
+*.pdb
+*.dbmdl
+*.cache
+*.zip
+*.tar
+*.gz
+
+# VS Code
+.vscode/
+.vscode-test/
+
+# Visual Studio
+.vs/
+*.db
+*.opendb
+
+# Rider
+.idea/
+*.sln.iml
+
+# Test results
+[Tt]est[Rr]esult*/
+[Bb]uild[Ll]og.*
+
+# NPM / Yarn
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment variables
+.env
+.env.*
+
+# NuGet
+*.nupkg
+*.snupkg
+.nuget/
+packages/
+project.lock.json
+project.fragment.lock.json
+
+# Publish
+publish/
+out/
+dist/
+
+# Docker
+docker-compose.override.yml
+.dockerignore
+
+# ReSharper
+_ReSharper*/
+*.[Rr]e[Ss]harper
+
+# Coverage
+coverage/
+*.coverage
+*.coveragexml
+
+# Entity Framework Migrations logs
+Migrations/
+
+# JetBrains Rider, Visual Studio cache
+.idea/
+.vs/
+
+# Other files
+Thumbs.db
+desktop.ini
+*.tmp
+*.bak
+
+# Ignore runtime-generated files
+wwwroot/lib/
+wwwroot/dist/
